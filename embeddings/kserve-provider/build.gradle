@@ -7,7 +7,7 @@ dependencies {
   implementation 'io.grpc:grpc-netty-shaded:1.86.0'
   implementation 'io.grpc:grpc-protobuf:1.86.0'
   implementation 'io.grpc:grpc-stub:1.86.0'
-  implementation 'com.google.protobuf:protobuf-java:4.36.2'
+  implementation 'com.google.protobuf:protobuf-java:4.37.0'
   // Generated gRPC stubs annotate with javax.annotation.Generated.
   compileOnly 'org.apache.tomcat:annotations-api:6.0.53'
 
